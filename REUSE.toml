@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 AutoTrace contributors
+# SPDX-License-Identifier: MIT
+
+version = 1
+SPDX-PackageName = "autotrace.github.io"
+SPDX-PackageSupplier = "Peter Lemenkov <lemenkov@gmail.com>"
+SPDX-PackageDownloadLocation = "https://github.com/autotrace/autotrace.github.io"
+
+[[annotations]]
+path = "README.md"
+SPDX-FileCopyrightText = "2026 AutoTrace contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "LICENSE"
+SPDX-FileCopyrightText = "2026 AutoTrace contributors"
+SPDX-License-Identifier = "MIT"
